@@ -1,0 +1,1 @@
+# Dentsayan-a-z-ve-di-sa-l-polikinli-i
